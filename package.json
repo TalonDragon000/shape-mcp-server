@@ -36,7 +36,10 @@
     "compile": "npx hardhat compile"
   },
   "dependencies": {
+    "@ai-sdk/openai": "^2.0.19",
+    "@modelcontextprotocol/sdk": "^1.17.4",
     "@rarible/protocol-mcp": "^0.0.4",
+    "ai": "^5.0.22",
     "alchemy-sdk": "^3.6.1",
     "express-rate-limit": "^8.0.1",
     "ioredis": "^5.6.1",
