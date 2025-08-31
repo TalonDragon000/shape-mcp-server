@@ -1,10 +1,11 @@
+
 import { type Middleware } from 'xmcp';
 import rateLimit from 'express-rate-limit';
 
 // Rate limit deployed version, tweak or remove when self-hosting.
 const limiter = rateLimit({
-  windowMs: 15 * 60 * 1000, // 15 minutes
-  max: 75, // limit each IP requests per windowMs
+  windowMs: 60 * 60 * 1000, // 60 minutes
+  max: 1000, // limit each IP requests per windowMs
   message: {
     error: 'Too many requests from this IP, please try again later.',
   },
